@@ -370,8 +370,8 @@ Found a helpful prompt? Add it to this library! Include:
 
 ## Additional Resources
 - [COPILOT_ONBOARDING.md](./COPILOT_ONBOARDING.md) - Get started with Copilot
-- [PULL_REQUEST_TEMPLATE.md](./.github/PULL_REQUEST_TEMPLATE.md) - PR workflow
-- [.copilot/config.yaml](./.copilot/config.yaml) - Copilot configuration
+- [PULL_REQUEST_TEMPLATE.md](.github/PULL_REQUEST_TEMPLATE.md) - PR workflow
+- [.copilot/config.yaml](.copilot/config.yaml) - Copilot configuration
 
 ---
 

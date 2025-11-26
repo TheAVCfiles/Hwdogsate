@@ -37,7 +37,7 @@ Welcome! This guide helps ADHD creators leverage GitHub Copilot and AI-assisted 
 
 4. **Bookmark Key Files**
    - [ADHD_Copilot_Prompt_Library.md](./ADHD_Copilot_Prompt_Library.md) - Your prompt reference
-   - [PULL_REQUEST_TEMPLATE.md](./.github/PULL_REQUEST_TEMPLATE.md) - PR workflow
+   - [PULL_REQUEST_TEMPLATE.md](.github/PULL_REQUEST_TEMPLATE.md) - PR workflow
 
 ✅ **You're ready to go!** Continue reading to level up your workflow.
 
@@ -108,7 +108,7 @@ Use Copilot to generate:
 - PR descriptions
 - Quick inline comments
 
-**Use**: [PR Template](./PULL_REQUEST_TEMPLATE.md) for structure
+**Use**: [PR Template](.github/PULL_REQUEST_TEMPLATE.md) for structure
 
 ---
 
@@ -280,7 +280,7 @@ Help me understand what I was doing and where to continue.
 **Symptom**: Anxious about code reviews, PRs
 **Solution**:
 - Use Copilot Chat to pre-review your code
-- Use [PR Template](./PULL_REQUEST_TEMPLATE.md) for structure
+- Use [PR Template](.github/PULL_REQUEST_TEMPLATE.md) for structure
 - Add "Copilot Suggestions" section to PR
 - Frame as "Copilot and I worked on this" (shared responsibility)
 
@@ -367,8 +367,8 @@ Learn these for speed:
 
 ### Internal
 - [ADHD_Copilot_Prompt_Library.md](./ADHD_Copilot_Prompt_Library.md)
-- [PULL_REQUEST_TEMPLATE.md](./.github/PULL_REQUEST_TEMPLATE.md)
-- [.copilot/config.yaml](./.copilot/config.yaml)
+- [PULL_REQUEST_TEMPLATE.md](.github/PULL_REQUEST_TEMPLATE.md)
+- [.copilot/config.yaml](.copilot/config.yaml)
 
 ### External
 - [GitHub Copilot Docs](https://docs.github.com/en/copilot)
