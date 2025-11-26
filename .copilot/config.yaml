@@ -1,0 +1,352 @@
+# GitHub Copilot Configuration for ADHD Workflow
+
+# This configuration file provides reference settings and documentation links
+# for optimizing GitHub Copilot for ADHD-friendly development workflows.
+
+---
+
+## Project Information
+project:
+  name: "Hwdogsate"
+  description: "Project with ADHD-optimized Copilot workflow"
+  repository: "TheAVCfiles/Hwdogsate"
+
+---
+
+## ADHD Workflow Documentation
+
+# Core documentation files for ADHD-optimized development
+documentation:
+  prompt_library:
+    path: "../ADHD_Copilot_Prompt_Library.md"
+    description: "Curated prompt recipes for coding, debugging, documentation, and more"
+    use_when:
+      - "Starting a new task and need direction"
+      - "Stuck and need prompt ideas"
+      - "Want to optimize a specific workflow"
+    
+  onboarding:
+    path: "../COPILOT_ONBOARDING.md"
+    description: "Complete onboarding guide for ADHD creators using Copilot"
+    use_when:
+      - "New to GitHub Copilot"
+      - "Setting up ADHD-friendly workflows"
+      - "Need workflow tips and strategies"
+    
+  pr_template:
+    path: "../.github/PULL_REQUEST_TEMPLATE.md"
+    description: "PR template with ADHD workflow checklist and Copilot sections"
+    use_when:
+      - "Creating a pull request"
+      - "Need structure for PR description"
+      - "Want to track completion with checklists"
+    
+  release_notes:
+    path: "../AUTORELEASE_NOTES.md"
+    description: "Template for generating automated release notes"
+    use_when:
+      - "Preparing a release"
+      - "Documenting changes for users"
+      - "Generating changelogs"
+
+---
+
+## Quick Reference - Essential Prompts
+
+# Most commonly used prompts from the library
+quick_prompts:
+  
+  focus_mode:
+    description: "Start a focused work session"
+    prompt: |
+      I'm starting a [time period] focus session on [task].
+      Help me:
+      1. Break it into [time]-minute chunks
+      2. Identify what to do first
+      3. List what I can skip for now
+      4. Set clear stopping points
+  
+  context_recovery:
+    description: "Recover context after interruption"
+    prompt: |
+      I'm returning to [project/task] after a break.
+      Help me quickly understand:
+      - What I was working on
+      - What I completed
+      - What's left to do
+      - Where to start next
+  
+  break_down_task:
+    description: "Break large task into manageable pieces"
+    prompt: |
+      Break down this task into small, manageable subtasks:
+      [main task description]
+      For each subtask provide:
+      - Clear objective
+      - Estimated complexity
+      - Dependencies
+      - Success criteria
+  
+  quick_wins:
+    description: "Generate list of quick wins"
+    prompt: |
+      List quick wins I can accomplish in the next [time period] for [project]:
+      - Must be completable
+      - Should provide immediate value
+      - Can build momentum
+      - Low risk of complications
+  
+  scope_check:
+    description: "Prevent scope creep"
+    prompt: |
+      I'm getting sidetracked. Help me:
+      - Identify scope creep
+      - Separate must-have from nice-to-have
+      - Create a "later" list for good ideas
+      - Refocus on the core goal: [goal]
+
+---
+
+## Copilot Settings Recommendations
+
+# Suggested IDE settings for ADHD-friendly experience
+settings:
+  
+  inline_suggestions:
+    enabled: true
+    accept_key: "Tab"
+    dismiss_key: "Esc"
+    cycle_forward: "Alt+]"
+    cycle_backward: "Alt+["
+    note: "Keep enabled to reduce friction and maintain flow"
+  
+  copilot_chat:
+    enabled: true
+    keyboard_shortcut: "Ctrl+Shift+I" # or Cmd+Shift+I on Mac
+    inline_chat: "Ctrl+I" # or Cmd+I on Mac
+    note: "Use chat liberally when stuck - even vague questions help"
+  
+  ghost_text:
+    style: "dimmed"
+    note: "Visual indication of suggestions without being distracting"
+  
+  auto_trigger:
+    enabled: true
+    note: "Suggestions appear automatically as you type"
+
+---
+
+## Keyboard Shortcuts Reference
+
+shortcuts:
+  essential:
+    - action: "Accept suggestion"
+      keys: "Tab"
+      context: "When ghost text appears"
+    
+    - action: "Dismiss suggestion"
+      keys: "Esc"
+      context: "When you want to ignore suggestion"
+    
+    - action: "Next suggestion"
+      keys: "Alt+] or Option+]"
+      context: "Cycle through alternative suggestions"
+    
+    - action: "Previous suggestion"
+      keys: "Alt+[ or Option+["
+      context: "Go back to previous suggestion"
+    
+    - action: "Open inline chat"
+      keys: "Ctrl+I or Cmd+I"
+      context: "Quick questions in context"
+    
+    - action: "Open chat panel"
+      keys: "Ctrl+Shift+I or Cmd+Shift+I"
+      context: "Extended conversations"
+  
+  chat_commands:
+    - command: "/explain"
+      description: "Explain selected code"
+    
+    - command: "/fix"
+      description: "Suggest fixes for bugs/errors"
+    
+    - command: "/tests"
+      description: "Generate unit tests"
+    
+    - command: "/doc"
+      description: "Generate documentation"
+    
+    - command: "/simplify"
+      description: "Refactor for clarity"
+
+---
+
+## Context Variables
+
+# Use these in Copilot Chat to reference specific context
+context_variables:
+  - variable: "#file"
+    description: "Reference specific file"
+    example: "#file:config.yaml How do I add a new setting?"
+  
+  - variable: "#selection"
+    description: "Reference currently selected code"
+    example: "#selection Explain what this does"
+  
+  - variable: "#codebase"
+    description: "Search entire codebase"
+    example: "#codebase Where is authentication handled?"
+  
+  - variable: "#git"
+    description: "Reference git history"
+    example: "#git What changed in the last commit?"
+
+---
+
+## Workflow Automation
+
+# Suggested automation and tooling
+automation:
+  
+  commit_messages:
+    tool: "Copilot Chat"
+    prompt: "Generate a clear commit message for these changes: [git diff]"
+    format: "Conventional Commits (feat:, fix:, docs:, etc.)"
+  
+  pr_descriptions:
+    tool: "PR Template + Copilot"
+    workflow: "Use PULL_REQUEST_TEMPLATE.md and fill with Copilot assistance"
+  
+  documentation:
+    tool: "Copilot /doc command"
+    prompt: "Generate documentation for this [function/module/API]"
+  
+  test_generation:
+    tool: "Copilot /tests command"
+    prompt: "Generate unit tests for [selected code]"
+
+---
+
+## ADHD-Specific Workflow Tips
+
+workflow_tips:
+  
+  starting_work:
+    - "Review ADHD_Copilot_Prompt_Library.md for relevant prompts"
+    - "Use 'focus_mode' prompt to plan session"
+    - "Set timer for focused work blocks (25-40 minutes)"
+    - "Pick smallest/most interesting task first"
+  
+  during_work:
+    - "Accept Copilot suggestions liberally to maintain momentum"
+    - "Use chat when stuck for more than 2 minutes"
+    - "Let Copilot handle boilerplate and repetitive code"
+    - "Take breaks between tasks to avoid burnout"
+  
+  handling_interruptions:
+    - "Leave TODO comments with context before breaks"
+    - "Use 'context_recovery' prompt when returning"
+    - "Commit work frequently (even if incomplete)"
+  
+  before_submitting:
+    - "Use PR template for structure"
+    - "Ask Copilot to review your code"
+    - "Generate commit message with Copilot"
+    - "Update checklist in PR description"
+  
+  managing_scope:
+    - "Use 'scope_check' prompt when feeling overwhelmed"
+    - "Create 'later' list for tangential ideas"
+    - "Focus on core goal, ignore nice-to-haves initially"
+    - "Use 'quick_wins' prompt for momentum"
+
+---
+
+## External Resources
+
+external_links:
+  
+  official_docs:
+    - name: "GitHub Copilot Documentation"
+      url: "https://docs.github.com/en/copilot"
+    
+    - name: "Copilot Chat Guide"
+      url: "https://docs.github.com/en/copilot/github-copilot-chat/using-github-copilot-chat"
+    
+    - name: "Copilot Best Practices"
+      url: "https://github.blog/developer-skills/github/how-to-use-github-copilot-in-your-ide-tips-tricks-and-best-practices/"
+  
+  adhd_resources:
+    - name: "ADHD & Coding"
+      description: "Understanding ADHD in development contexts"
+    
+    - name: "Focus Techniques"
+      description: "Pomodoro, time blocking, and other focus strategies"
+
+---
+
+## Project-Specific Context
+
+# Add project-specific patterns, conventions, and context here
+# Copilot will reference this when providing suggestions
+
+project_context:
+  
+  coding_conventions:
+    # Add your coding style guide, naming conventions, etc.
+    note: "Document project-specific patterns here"
+  
+  architecture:
+    # Brief architecture overview
+    note: "Add high-level architecture notes"
+  
+  common_patterns:
+    # Frequently used patterns in this codebase
+    note: "Document recurring patterns for Copilot to learn"
+  
+  gotchas:
+    # Known issues, workarounds, or tricky areas
+    note: "List common pitfalls and how to avoid them"
+
+---
+
+## Customization Notes
+
+# This config file is a reference and starting point.
+# Customize it to fit your specific project and workflow needs.
+
+customization:
+  usage: |
+    1. Review each section and adjust to your needs
+    2. Add project-specific context to help Copilot
+    3. Update prompts based on what works for you
+    4. Share effective prompts with team
+    5. Keep this file version-controlled
+  
+  adding_prompts:
+    - "Test new prompts in Copilot Chat first"
+    - "If a prompt works well, add it to quick_prompts"
+    - "Share successful prompts in ADHD_Copilot_Prompt_Library.md"
+  
+  maintenance:
+    - "Update as workflow evolves"
+    - "Remove prompts that don't work"
+    - "Add new shortcuts and commands you discover"
+    - "Keep external links current"
+
+---
+
+## Version
+
+version: "1.0.0"
+last_updated: "2025-11-26"
+maintained_by: "Project Team"
+
+---
+
+# For more information, see:
+# - ADHD_Copilot_Prompt_Library.md - Comprehensive prompt collection
+# - COPILOT_ONBOARDING.md - Complete onboarding guide
+# - .github/PULL_REQUEST_TEMPLATE.md - PR workflow
+# - AUTORELEASE_NOTES.md - Release documentation
